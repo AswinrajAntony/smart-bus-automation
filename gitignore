@@ -1,0 +1,20 @@
+# Arduino build artifacts
+build/
+*.elf
+*.bin
+*.hex
+*.map
+
+# IDE files
+.vscode/
+*.code-workspace
+*.suo
+*.user
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Credentials (NEVER commit real WiFi passwords)
+secrets.h
+credentials.h
